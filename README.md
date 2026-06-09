@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Abdessalam%20Gherghouch&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20Engineer%20in%20progress%20%E2%80%94%20learning%20by%20building%20real%20things&descAlignY=62&descColor=00D4AA&descSize=16"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Abdessalam%20Gherghouch&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20%Software20in%20Engineer%20%E2%80%94%20learning%20by%20building%20real%20things&descAlignY=62&descColor=00D4AA&descSize=16"/>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3000&pause=800&color=00D4AA&center=true&vCenter=true&width=600&lines=AI+Systems+Engineer+%E2%9A%99%EF%B8%8F;Architecting+Scalable+LLM+Solutions+%F0%9F%9A%80;Designing+Agentic+AI+%26+RAG+Infrastructures+%F0%9F%9B%A0%EF%B8%8F;Learning+by+building+complex+AI+workflows+%E2%9C%A8)](https://git.io/typing-svg)
 
